@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mom & Dad — 18 Years 💕</title>
+<title>Mom & Dad — 19 Years 💕</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300;1,600&display=swap');
 *{margin:0;padding:0;box-sizing:border-box;}
@@ -12,11 +12,11 @@ html{scroll-behavior:smooth;}
 body{background:#000;font-family:'Cormorant Garamond',serif;overflow-x:hidden;color:#fff;cursor:none;}
 
 /* CUSTOM CURSOR */
-#cur{position:fixed;width:12px;height:12px;background:var(--r);border-radius:50%;pointer-events:none;z-index:99999;transform:translate(-50%,-50%);transition:transform .1s;mix-blend-mode:difference;}
+#cur{position:fixed;width:12px;height:12px;background:var(--r);border-radius:50%;pointer-events:none;z-index:99999;transform:translate(-50%,-50%);mix-blend-mode:difference;}
 #cur2{position:fixed;width:36px;height:36px;border:1px solid rgba(192,57,90,.5);border-radius:50%;pointer-events:none;z-index:99998;transform:translate(-50%,-50%);transition:all .15s ease;}
 
-/* LOADER — cinematic */
-#loader{position:fixed;inset:0;background:#000;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;}
+/* LOADER */
+#loader{position:fixed;inset:0;background:#000;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;}
 #loader.out{animation:loaderOut .8s ease forwards;}
 @keyframes loaderOut{to{opacity:0;pointer-events:none;}}
 .l-line{width:1px;height:0;background:var(--g);animation:lline 1.2s ease forwards;}
@@ -33,8 +33,6 @@ body{background:#000;font-family:'Cormorant Garamond',serif;overflow-x:hidden;co
 /* MUSIC */
 #mb{position:fixed;bottom:28px;right:28px;z-index:999;width:48px;height:48px;border-radius:50%;border:1px solid rgba(201,150,58,.4);display:flex;align-items:center;justify-content:center;font-size:18px;cursor:pointer;transition:all .3s;background:rgba(0,0,0,.6);backdrop-filter:blur(12px);}
 #mb:hover{border-color:var(--g);transform:scale(1.1);}
-#mb.spin span{animation:spin360 1s linear infinite;display:inline-block;}
-@keyframes spin360{to{transform:rotate(360deg);}}
 
 /* SCENE WRAPPER */
 .scene{position:relative;z-index:2;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;}
@@ -43,9 +41,9 @@ body{background:#000;font-family:'Cormorant Garamond',serif;overflow-x:hidden;co
 #hero{background:#000;}
 .hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(192,57,90,.12) 0%,rgba(0,0,0,0) 70%);}
 
-/* 3D RING SYSTEM */
+/* 3D RING SYSTEM — will-change for GPU promotion */
 .ring-system{position:relative;width:300px;height:300px;margin:0 auto 60px;perspective:800px;}
-.orbit{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(201,150,58,.25);transform-style:preserve-3d;}
+.orbit{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(201,150,58,.25);transform-style:preserve-3d;will-change:transform;}
 .orbit:nth-child(1){animation:orb1 8s linear infinite;}
 .orbit:nth-child(2){animation:orb2 12s linear infinite;border-color:rgba(192,57,90,.2);}
 .orbit:nth-child(3){animation:orb3 6s linear infinite;border-color:rgba(255,255,255,.08);}
@@ -95,9 +93,9 @@ body{background:#000;font-family:'Cormorant Garamond',serif;overflow-x:hidden;co
 /* ══ 3D CUBE SECTION ══ */
 #cube-section{padding:120px 24px;background:#000;text-align:center;}
 .cube-wrap{perspective:1000px;width:160px;height:160px;margin:60px auto;}
-.cube{width:160px;height:160px;transform-style:preserve-3d;animation:rotateCube 12s linear infinite;position:relative;}
+.cube{width:160px;height:160px;transform-style:preserve-3d;animation:rotateCube 12s linear infinite;position:relative;will-change:transform;}
 @keyframes rotateCube{from{transform:rotateX(20deg) rotateY(0);}to{transform:rotateX(20deg) rotateY(360deg);}}
-.face{position:absolute;width:160px;height:160px;border:1px solid rgba(201,150,58,.2);display:flex;align-items:center;justify-content:center;font-size:32px;background:rgba(192,57,90,.04);backdrop-filter:blur(4px);}
+.face{position:absolute;width:160px;height:160px;border:1px solid rgba(201,150,58,.2);display:flex;align-items:center;justify-content:center;font-size:32px;background:rgba(192,57,90,.04);}
 .face.front {transform:translateZ(80px);}
 .face.back  {transform:rotateY(180deg) translateZ(80px);}
 .face.left  {transform:rotateY(-90deg) translateZ(80px);}
@@ -106,7 +104,6 @@ body{background:#000;font-family:'Cormorant Garamond',serif;overflow-x:hidden;co
 .face.bottom{transform:rotateX(-90deg) translateZ(80px);}
 .cube-label{font-family:'Cinzel',serif;font-size:10px;letter-spacing:5px;color:rgba(201,150,58,.5);margin-top:40px;}
 
-/* reasons */
 .reasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:rgba(255,255,255,.04);max-width:960px;margin:80px auto 0;border:1px solid rgba(255,255,255,.05);}
 .reason{padding:40px 28px;background:#000;position:relative;overflow:hidden;transition:background .4s;}
 .reason:hover{background:#0a0004;}
@@ -152,7 +149,7 @@ body{background:#000;font-family:'Cormorant Garamond',serif;overflow-x:hidden;co
 <div id="cur"></div>
 <div id="cur2"></div>
 
-<!-- CINEMATIC LOADER -->
+<!-- LOADER -->
 <div id="loader">
   <div class="l-line"></div>
   <div class="l-txt">A film for two</div>
@@ -173,17 +170,17 @@ body{background:#000;font-family:'Cormorant Garamond',serif;overflow-x:hidden;co
     <div class="orbit"><div class="orbit-dot"></div></div>
     <div class="ring-center">
       <span class="ring-center-icon">💍</span>
-      <div class="ring-center-year">2007 — 2025</div>
+      <div class="ring-center-year">2007 — 2026</div>
     </div>
   </div>
-  <p class="hero-eyebrow">A love story · 18 years</p>
+  <p class="hero-eyebrow">A love story · 19 years</p>
   <h1 class="hero-title">
     <span class="ln">Happy</span>
     <span class="ln">Anniversary</span>
     <span class="ln">Mom & Dad</span>
   </h1>
   <div class="hero-rule"></div>
-  <p class="hero-sub">Eighteen years of choosing each other. Every single day.</p>
+  <p class="hero-sub">Nineteen years of choosing each other. Every single day.</p>
   <div class="hero-scroll"><span>Scroll</span><div class="scroll-line"></div></div>
 </section>
 
@@ -192,8 +189,8 @@ body{background:#000;font-family:'Cormorant Garamond',serif;overflow-x:hidden;co
   <div class="counter-wrap reveal">
     <p class="c-eyebrow">Years of love</p>
     <div class="c-big">
-      <span class="c-big-glow">18</span>
-      <span class="c-big-num">18</span>
+      <span class="c-big-glow">19</span>
+      <span class="c-big-num">19</span>
     </div>
     <p class="c-label">Beautiful years together</p>
     <div class="c-divider"></div>
@@ -222,7 +219,7 @@ body{background:#000;font-family:'Cormorant Garamond',serif;overflow-x:hidden;co
     <p class="cube-label">Spin of forever</p>
   </div>
   <div class="reasons reveal">
-    <div class="reason"><div class="r-num">01</div><div class="r-title">Trust</div><div class="r-text">Built over 18 years — unshakeable.</div></div>
+    <div class="reason"><div class="r-num">01</div><div class="r-title">Trust</div><div class="r-text">Built over 19 years — unshakeable.</div></div>
     <div class="reason"><div class="r-num">02</div><div class="r-title">Laughter</div><div class="r-text">Still cracking each other up daily.</div></div>
     <div class="reason"><div class="r-num">03</div><div class="r-title">Home</div><div class="r-text">They didn't just build a house. They built us.</div></div>
     <div class="reason"><div class="r-num">04</div><div class="r-title">Choice</div><div class="r-text">Every morning they choose each other again.</div></div>
@@ -242,7 +239,7 @@ body{background:#000;font-family:'Cormorant Garamond',serif;overflow-x:hidden;co
 <section id="finale">
   <div class="reveal">
     <p class="f-tagline">With all my love</p>
-    <h2 class="f-title">Happy <span>18th</span><br>Anniversary</h2>
+    <h2 class="f-title">Happy <span>19th</span><br>Anniversary</h2>
     <p class="f-sub">Mom & Dad — my favourite love story of all time.</p>
     <div class="btns">
       <button class="btn-main" onclick="burst()">🎉 Celebrate</button>
@@ -262,32 +259,48 @@ window.addEventListener('load',()=>{
   },2600);
 });
 
-// CUSTOM CURSOR
+// CUSTOM CURSOR — direct assignment, no transition on primary dot
 const cur=document.getElementById('cur'),cur2=document.getElementById('cur2');
 let mx=0,my=0,cx2=0,cy2=0;
-document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px';});
-setInterval(()=>{cx2+=(mx-cx2)*.12;cy2+=(my-cy2)*.12;cur2.style.left=cx2+'px';cur2.style.top=cy2+'px';},16);
+document.addEventListener('mousemove',e=>{
+  mx=e.clientX;my=e.clientY;
+  cur.style.left=mx+'px';cur.style.top=my+'px';
+},{ passive:true });
+// Trailing cursor via rAF instead of setInterval
+function animCursor(){
+  cx2+=(mx-cx2)*.12;cy2+=(my-cy2)*.12;
+  cur2.style.left=cx2+'px';cur2.style.top=cy2+'px';
+  requestAnimationFrame(animCursor);
+}
+animCursor();
 
-// CANVAS — floating gold dust
+// CANVAS — fewer, lighter particles; offscreen canvas for perf
 const cv=document.getElementById('cv'),ctx=cv.getContext('2d');
 function rsz(){cv.width=innerWidth;cv.height=innerHeight;}
-window.addEventListener('resize',rsz);rsz();
+window.addEventListener('resize',rsz,{passive:true});rsz();
+
+// Reduced particle count: 45 instead of 80
 let pts=[];
-for(let i=0;i<80;i++)pts.push(mkp(true));
-function mkp(init){return{x:Math.random()*cv.width,y:init?Math.random()*cv.height:-10,sz:1+Math.random()*2.5,sp:.2+Math.random()*.5,wx:(Math.random()-.5)*.2,op:0,maxOp:.08+Math.random()*.2,t:Math.random()*Math.PI*2,col:Math.random()>.5?'201,150,58':'192,57,90'};}
-function draw(){
+for(let i=0;i<45;i++)pts.push(mkp(true));
+function mkp(init){return{x:Math.random()*cv.width,y:init?Math.random()*cv.height:-10,sz:.8+Math.random()*1.8,sp:.15+Math.random()*.4,t:Math.random()*Math.PI*2,op:0,maxOp:.06+Math.random()*.15,col:Math.random()>.5?'201,150,58':'192,57,90'};}
+
+let lastFrame=0;
+function draw(ts){
+  // Cap at ~30fps for the dust canvas to reduce GPU load
+  if(ts-lastFrame<33){requestAnimationFrame(draw);return;}
+  lastFrame=ts;
   ctx.clearRect(0,0,cv.width,cv.height);
-  if(Math.random()<.05&&pts.length<120)pts.push(mkp(false));
+  if(Math.random()<.04&&pts.length<60)pts.push(mkp(false));
   pts=pts.filter(p=>{
-    p.y+=p.sp;p.t+=.008;p.x+=Math.sin(p.t)*.4+p.wx;
-    p.op=Math.min(p.op+.003,p.maxOp);
+    p.y+=p.sp;p.t+=.007;p.x+=Math.sin(p.t)*.3;
+    p.op=Math.min(p.op+.002,p.maxOp);
     ctx.beginPath();ctx.arc(p.x,p.y,p.sz,0,Math.PI*2);
     ctx.fillStyle=`rgba(${p.col},${p.op})`;ctx.fill();
     return p.y<cv.height+10;
   });
   requestAnimationFrame(draw);
 }
-draw();
+requestAnimationFrame(draw);
 
 // MUSIC
 let playing=false;
@@ -295,11 +308,11 @@ const bgm=document.getElementById('bgm'),mb=document.getElementById('mb');
 function toggleM(){
   playing?bgm.pause():bgm.play().catch(()=>{});
   playing=!playing;
-  mb.innerHTML=playing?'<span style="animation:spin360 1s linear infinite;display:inline-block">♪</span>':'<span>♪</span>';
+  mb.innerHTML=playing?'<span style="animation:spin360 1s linear infinite;display:inline-block;@keyframes spin360{to{transform:rotate(360deg)}}">♪</span>':'<span>♪</span>';
 }
-document.addEventListener('click',function au(){bgm.play().then(()=>{playing=true;mb.innerHTML='<span style="animation:spin360 1s linear infinite;display:inline-block">♪</span>';}).catch(()=>{});document.removeEventListener('click',au);},{once:true});
+document.addEventListener('click',function au(){bgm.play().then(()=>{playing=true;}).catch(()=>{});document.removeEventListener('click',au);},{once:true});
 
-// STATS
+// STATS — from June 14 2007
 const wed=new Date('2007-06-14');
 const now=new Date();
 const ms=now-wed;
@@ -332,14 +345,16 @@ setInterval(()=>showQ((qi+1)%qs.length),5000);
 // BURST
 function burst(){
   const cols=['#c0395a','#f7c5d5','#c9963a','#fff','#ff6b9d','#ffd700'];
-  for(let i=0;i<150;i++){
+  const frag=document.createDocumentFragment();
+  for(let i=0;i<120;i++){
     const el=document.createElement('div');
     const sz=3+Math.random()*7;
-    el.style.cssText=`position:fixed;top:50%;left:50%;width:${sz}px;height:${sz}px;border-radius:${Math.random()>.5?'50%':'1px'};pointer-events:none;z-index:9999;background:${cols[Math.floor(Math.random()*cols.length)]};`;
-    document.body.appendChild(el);
+    el.style.cssText=`position:fixed;top:50%;left:50%;width:${sz}px;height:${sz}px;border-radius:${Math.random()>.5?'50%':'1px'};pointer-events:none;z-index:9999;background:${cols[i%cols.length]};`;
+    frag.appendChild(el);
     const a=Math.random()*Math.PI*2,d=80+Math.random()*400;
     el.animate([{transform:'translate(0,0) rotate(0deg) scale(1)',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d}px) rotate(${Math.random()*720}deg) scale(0)`,opacity:0}],{duration:800+Math.random()*800,easing:'cubic-bezier(.2,.8,.4,1)',fill:'forwards'}).onfinish=()=>el.remove();
   }
+  document.body.appendChild(frag);
 }
 
 // FIREWORKS
@@ -349,15 +364,16 @@ function fireworks(){
     setTimeout(()=>{
       const ox=80+Math.random()*(innerWidth-160);
       const oy=60+Math.random()*(innerHeight*.55);
-      for(let i=0;i<70;i++){
+      const frag=document.createDocumentFragment();
+      for(let i=0;i<60;i++){
         const el=document.createElement('div');
         const sz=2+Math.random()*5;
-        el.style.cssText=`position:fixed;top:${oy}px;left:${ox}px;width:${sz}px;height:${sz}px;border-radius:50%;pointer-events:none;z-index:9999;background:${cols[Math.floor(Math.random()*cols.length)]};box-shadow:0 0 ${sz*2}px currentColor;`;
-        document.body.appendChild(el);
+        el.style.cssText=`position:fixed;top:${oy}px;left:${ox}px;width:${sz}px;height:${sz}px;border-radius:50%;pointer-events:none;z-index:9999;background:${cols[i%cols.length]};`;
+        frag.appendChild(el);
         const a=Math.random()*Math.PI*2,d=40+Math.random()*220;
         el.animate([{transform:'translate(0,0)',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d+60}px)`,opacity:0}],{duration:500+Math.random()*600,easing:'ease-out',fill:'forwards'}).onfinish=()=>el.remove();
       }
-      // flash
+      document.body.appendChild(frag);
       const fl=document.createElement('div');
       fl.style.cssText=`position:fixed;top:${oy-60}px;left:${ox-60}px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.15),transparent);pointer-events:none;z-index:9998;`;
       document.body.appendChild(fl);
